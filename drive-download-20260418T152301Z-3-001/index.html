@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nicolas Belbeoch | Portfolio SISR</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap"
+    rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+ 
+</head>
+
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <a href="#home" class="logo">Nicolas.<span>SISR</span></a>
+    <div class="hamburger" onclick="toggleMenu()" id="ham">
+      <span></span><span></span><span></span>
+    </div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home" onclick="closeMenu()">Accueil</a></li>
+      <li><a href="#about" onclick="closeMenu()">Parcours</a></li>
+      <li><a href="#skills" onclick="closeMenu()">Compétences</a></li>
+      <li><a href="#projets" onclick="closeMenu()">Projets & Veille</a></li>
+      <li><a href="#contact" onclick="closeMenu()">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section id="home">
+    <div class="hero-inner">
+      <div class="avatar-wrap fade-up">
+        <div class="avatar-ring">
+          <div class="avatar-inner">NB</div>
+        </div>
+        <div class="status-dot" title="Disponible pour un stage"></div>
+      </div>
+      <h1 class="fade-up delay-1">Nicolas <em>Belbeoch</em></h1>
+      <p class="hero-sub fade-up delay-1">Étudiant en BTS SIO – Option SISR</p>
+      <p class="hero-role fade-up delay-2">Solutions d'Infrastructure, Systèmes et Réseaux</p>
+      <div class="stage-badge fade-up delay-2">Stage recherché : 26 mai au 24 juin</div>
+      <div class="hero-btns fade-up delay-3">
+        <a href="https://portfolio-nicolas-belbeoch.netlify.app/CV_Nicolas_Belbeoch.pdf" target="_blank"
+          class="btn btn-blue">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 16l-6-6h4V4h4v6h4zm-8 2h16v2H4z" />
+          </svg>
+          Télécharger CV (PDF)
+        </a>
+        <a href="#projets" class="btn btn-outline">Découvrir mes travaux</a>
+      </div>
+      <div class="hero-socials fade-up delay-4">
+        <a href="https://github.com/Nicolas815-wq" target="_blank" title="GitHub">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+            <path
+              d="M12 2C6.48 2 2 6.58 2 12.26c0 4.53 2.87 8.37 6.84 9.72.5.09.68-.22.68-.49v-1.7c-2.78.62-3.37-1.37-3.37-1.37-.45-1.17-1.1-1.48-1.1-1.48-.9-.63.07-.62.07-.62 1 .07 1.52 1.05 1.52 1.05.89 1.56 2.33 1.11 2.9.85.09-.66.35-1.11.63-1.37-2.22-.26-4.56-1.13-4.56-5.04 0-1.11.39-2.02 1.03-2.73-.1-.26-.45-1.29.1-2.69 0 0 .84-.27 2.75 1.05A9.4 9.4 0 0 1 12 7.83c.85 0 1.7.12 2.5.34 1.9-1.32 2.74-1.05 2.74-1.05.55 1.4.2 2.43.1 2.69.64.71 1.03 1.62 1.03 2.73 0 3.92-2.34 4.78-4.57 5.03.36.32.68.94.68 1.9v2.82c0 .27.18.59.69.49A10.27 10.27 0 0 0 22 12.26C22 6.58 17.52 2 12 2z" />
+          </svg>
+        </a>
+        <a href="https://www.linkedin.com/in/nicolas-belbeoch-3893722bb/" target="_blank" title="LinkedIn">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+            <path
+              d="M19 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2zM9 17H6.5v-7H9v7zM7.75 8.56a1.44 1.44 0 1 1 0-2.88 1.44 1.44 0 0 1 0 2.88zM18 17h-2.5v-3.5c0-.83-.67-1.5-1.5-1.5s-1.5.67-1.5 1.5V17H10v-7h2.5v1.12c.5-.75 1.38-1.12 2.25-1.12C16.55 10 18 11.45 18 13.5V17z" />
+          </svg>
+        </a>
+        <a href="mailto:nicolasbelbeoch974@gmail.com" title="Email">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+            <path
+              d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PARCOURS -->
+  <section id="about">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-eyebrow">Mon parcours</div>
+        <h2 class="section-title">Formation & Expérience</h2>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <div class="tl-dot">🎓</div>
+          <div class="tl-body">
+            <div class="tl-date">2025 – 2027</div>
+            <div class="tl-title">BTS SIO Option SISR</div>
+            <div class="tl-school">Lycée St-Louis, Châteaulin</div>
+            <div class="tl-desc">Formation aux services informatiques aux organisations. Spécialisation en
+              infrastructure, systèmes et réseaux.</div>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-dot">📊</div>
+          <div class="tl-body">
+            <div class="tl-date">2024</div>
+            <div class="tl-title">BTS Comptabilité-Gestion (1ère année)</div>
+            <div class="tl-school">Lycée Jules Lesven, Brest</div>
+            <div class="tl-desc">Acquisition de bases solides en gestion d'entreprise avant réorientation vers
+              l'informatique.</div>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-dot">🏫</div>
+          <div class="tl-body">
+            <div class="tl-date">2021 – 2024</div>
+            <div class="tl-title">BAC STMG – Spécialité Ressources Humaines</div>
+            <div class="tl-school">Lycée Jules Lesven, Brest</div>
+            <div class="tl-desc">Baccalauréat Sciences & Technologies du Management et de la Gestion, obtenu avec
+              mention.</div>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-dot">🛒</div>
+          <div class="tl-body">
+            <div class="tl-date">Expérience Pro</div>
+            <div class="tl-title">Employé polyvalent – Leclerc</div>
+            <div class="tl-school">Brest</div>
+            <div class="tl-desc">Développement du travail d'équipe, de la rigueur et des soft skills en environnement
+              professionnel exigeant.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMPÉTENCES -->
+  <section id="skills">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-eyebrow">Savoir-faire</div>
+        <h2 class="section-title">Compétences Techniques</h2>
+      </div>
+      <div class="skills-grid">
+  <div class="skill-card">
+    <div class="skill-emoji"><i class="bi bi-pc-display"></i></div>
+    <div class="skill-name">Systèmes & OS</div>
+    <div class="skill-desc">Administration de systèmes Linux et Windows Server en environnement professionnel.</div>
+    <div class="skill-tags"><span class="tag">Kali Linux</span><span class="tag">Debian</span><span class="tag">Windows Server</span><span class="tag">Shell</span></div>
+  </div>
+
+  <div class="skill-card">
+    <div class="skill-emoji"><i class="bi bi-diagram-3"></i></div>
+    <div class="skill-name">Réseaux & Infra</div>
+    <div class="skill-desc">Configuration d'architectures réseau, services et virtualisation d'environnements.</div>
+    <div class="skill-tags"><span class="tag">TCP/IP</span><span class="tag">VLAN</span><span class="tag">VMware</span><span class="tag">VirtualBox</span></div>
+  </div>
+
+  <div class="skill-card">
+    <div class="skill-emoji"><i class="bi bi-shield-lock"></i></div>
+    <div class="skill-name">Sécurité</div>
+    <div class="skill-desc">Analyse de vulnérabilités, pare-feu, VPN et mise en conformité avec les recommandations ANSSI.</div>
+    <div class="skill-tags"><span class="tag">pfSense</span><span class="tag">VPN</span><span class="tag">Nmap</span><span class="tag">ANSSI</span></div>
+  </div>
+
+  <div class="skill-card">
+    <div class="skill-emoji"><i class="bi bi-code-slash"></i></div>
+    <div class="skill-name">Développement</div>
+    <div class="skill-desc">Création de scripts d'automatisation et de pages web dynamiques.</div>
+    <div class="skill-tags"><span class="tag">HTML/CSS</span><span class="tag">PHP</span><span class="tag">JavaScript</span><span class="tag">SQL</span></div>
+  </div>
+
+  <div class="skill-card">
+    <div class="skill-emoji"><i class="bi bi-database"></i></div>
+    <div class="skill-name">Base de Données</div>
+    <div class="skill-desc">Conception de schémas BDD, requêtes avancées et gestion des utilisateurs.</div>
+    <div class="skill-tags"><span class="tag">MySQL</span><span class="tag">MariaDB</span><span class="tag">SQL</span><span class="tag">MCD/MLD</span></div>
+  </div>
+
+  <div class="skill-card">
+    <div class="skill-emoji"><i class="bi bi-broadcast"></i></div>
+    <div class="skill-name">Services Réseau</div>
+    <div class="skill-desc">Déploiement et administration des services réseau fondamentaux.</div>
+    <div class="skill-tags"><span class="tag">DNS</span><span class="tag">DHCP</span><span class="tag">FTP</span><span class="tag">Apache</span><span class="tag">Nginx</span></div>
+  </div>
+
+  <div class="skill-card">
+    <div class="skill-emoji"><i class="bi bi-microsoft"></i></div>
+    <div class="skill-name">Active Directory</div>
+    <div class="skill-desc">Gestion centralisée des utilisateurs, groupes, GPO et stratégies de sécurité.</div>
+    <div class="skill-tags"><span class="tag">AD DS</span><span class="tag">GPO</span><span class="tag">LDAP</span><span class="tag">DNS AD</span></div>
+  </div>
+
+  <div class="skill-card">
+    <div class="skill-emoji"><i class="bi bi-graph-up-arrow"></i></div>
+    <div class="skill-name">Monitoring</div>
+    <div class="skill-desc">Supervision et analyse des infrastructures réseaux et systèmes.</div>
+    <div class="skill-tags"><span class="tag">Nagios</span><span class="tag">Wireshark</span><span class="tag">Zabbix</span><span class="tag">Netdata</span></div>
+  </div>
+
+  <div class="skill-card">
+    <div class="skill-emoji"><i class="bi bi-box-seam"></i></div>
+    <div class="skill-name">Cloud & Conteneurs</div>
+    <div class="skill-desc">Déploiement d'applications conteneurisées et initiation aux plateformes cloud.</div>
+    <div class="skill-tags"><span class="tag">Docker</span><span class="tag">VPS</span><span class="tag">AWS</span><span class="tag">Portainer</span></div>
+  </div>
+
+  <div class="skill-card">
+    <div class="skill-emoji"><i class="bi bi-hdd-stack"></i></div>
+    <div class="skill-name">Sauvegarde & RAID</div>
+    <div class="skill-desc">Stratégies de sauvegarde, PRA et solutions de haute disponibilité.</div>
+    <div class="skill-tags"><span class="tag">RAID 1/5</span><span class="tag">Rsync</span><span class="tag">Bacula</span><span class="tag">PRA</span></div>
+  </div>
+
+  <div class="skill-card">
+    <div class="skill-emoji"><i class="bi bi-robot"></i></div>
+    <div class="skill-name">Automatisation</div>
+    <div class="skill-desc">Scripts d'automatisation de tâches répétitives et déploiement de configurations.</div>
+    <div class="skill-tags"><span class="tag">Bash</span><span class="tag">PowerShell</span><span class="tag">Cron</span><span class="tag">Ansible</span></div>
+  </div>
+
+  <div class="skill-card">
+    <div class="skill-emoji"><i class="bi bi-people"></i></div>
+    <div class="skill-name">Soft Skills</div>
+    <div class="skill-desc">Qualités humaines développées en milieu scolaire et professionnel.</div>
+    <div class="skill-tags"><span class="tag">Anglais B2</span><span class="tag">Équipe</span><span class="tag">Rigueur</span><span class="tag">Curiosité</span></div>
+  </div>
+</div>
+    </div>
+  </section>
+
+  <!-- PROJETS -->
+  <section id="projets">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-eyebrow">Mes réalisations</div>
+        <h2 class="section-title">Projets & Veille Technologique</h2>
+      </div>
+<div class="projects-grid">
+
+  <div class="proj-card">
+    <div class="proj-banner">
+      <img src="images/projet-pc-linux.jpg" alt="Montage PC Linux">
+    </div>
+    <div class="proj-body">
+      <div class="proj-cat">Atelier Pro</div>
+      <div class="proj-title">Montage & Config PC Linux</div>
+      <div class="proj-desc">Montage matériel complet, installation OS et scripts d'automatisation post-install.</div>
+      <div class="proj-techs"><span class="tech-badge">Debian</span><span class="tech-badge">Bash</span><span class="tech-badge">Matériel</span></div>
+    </div>
+  </div>
+
+  <div class="proj-card">
+    <div class="proj-banner">
+      <img src="images/projet-web.jpg" alt="Serveur Web">
+    </div>
+    <div class="proj-body">
+      <div class="proj-cat">Réseau Local</div>
+      <div class="proj-title">Serveur d'Hébergement Web</div>
+      <div class="proj-desc">Mise en place d'un environnement serveur en réseau local pour tester l'accessibilité et la sécurité d'un site.</div>
+      <div class="proj-techs"><span class="tech-badge">Apache</span><span class="tech-badge">Nginx</span><span class="tech-badge">SSL</span></div>
+    </div>
+  </div>
+
+  <div class="proj-card">
+    <div class="proj-banner">
+      <img src="images/projet-cyber.jpg" alt="Cybersécurité">
+    </div>
+    <div class="proj-body">
+      <div class="proj-cat">Veille Techno</div>
+      <div class="proj-title">Cybersécurité & ANSSI</div>
+      <div class="proj-desc">Suivi quotidien de l'actualité des menaces et des recommandations de l'ANSSI.</div>
+      <div class="proj-techs"><span class="tech-badge">ANSSI</span><span class="tech-badge">CVE</span><span class="tech-badge">Veille</span></div>
+    </div>
+  </div>
+
+  <div class="proj-card">
+    <div class="proj-banner">
+      <img src="images/projet-ad.jpg" alt="Active Directory">
+    </div>
+    <div class="proj-body">
+      <div class="proj-cat">Infrastructure</div>
+      <div class="proj-title">Déploiement Active Directory</div>
+      <div class="proj-desc">Installation et configuration d'un domaine AD complet : UO, GPO, et scripts PowerShell.</div>
+      <div class="proj-techs"><span class="tech-badge">Windows Server</span><span class="tech-badge">AD DS</span><span class="tech-badge">PowerShell</span></div>
+    </div>
+  </div>
+
+  <div class="proj-card">
+    <div class="proj-banner">
+      <img src="images/projet-pfsense.jpg" alt="pfSense VPN">
+    </div>
+    <div class="proj-body">
+      <div class="proj-cat">Sécurité Réseau</div>
+      <div class="proj-title">Pare-feu pfSense + VPN</div>
+      <div class="proj-desc">Configuration de règles de filtrage avancées et mise en place d'un tunnel VPN IPSec.</div>
+      <div class="proj-techs"><span class="tech-badge">pfSense</span><span class="tech-badge">IPSec</span><span class="tech-badge">NAT</span></div>
+    </div>
+  </div>
+
+  <div class="proj-card">
+    <div class="proj-banner">
+      <img src="images/projet-docker.jpg" alt="Infrastructure Docker">
+    </div>
+    <div class="proj-body">
+      <div class="proj-cat">Conteneurisation</div>
+      <div class="proj-title">Infrastructure Docker</div>
+      <div class="proj-desc">Création d'une stack conteneurisée avec Docker Compose (PHP, MySQL, Nginx).</div>
+      <div class="proj-techs"><span class="tech-badge">Docker</span><span class="tech-badge">Compose</span><span class="tech-badge">Nginx</span></div>
+    </div>
+  </div>
+
+  <div class="proj-card">
+    <div class="proj-banner">
+      <img src="images/projet-zabbix.jpg" alt="Monitoring Zabbix">
+    </div>
+    <div class="proj-body">
+      <div class="proj-cat">Supervision</div>
+      <div class="proj-title">Monitoring Réseau Zabbix</div>
+      <div class="proj-desc">Mise en place d'une solution de supervision complète avec alerting email et SMS.</div>
+      <div class="proj-techs"><span class="tech-badge">Zabbix</span><span class="tech-badge">SNMP</span><span class="tech-badge">Linux</span></div>
+    </div>
+  </div>
+
+  <div class="proj-card">
+    <div class="proj-banner">
+      <img src="images/projet-vlan.jpg" alt="Architecture VLAN">
+    </div>
+    <div class="proj-body">
+      <div class="proj-cat">Réseau</div>
+      <div class="proj-title">Architecture VLAN entreprise</div>
+      <div class="proj-desc">Segmentation réseau d'une PME : VLAN admin, prod, invités et routage inter-VLAN.</div>
+      <div class="proj-techs"><span class="tech-badge">VLAN</span><span class="tech-badge">Cisco</span><span class="tech-badge">802.1Q</span></div>
+    </div>
+  </div>
+
+  <div class="proj-card">
+    <div class="proj-banner">
+      <img src="images/projet-vps.jpg" alt="VPS Linux">
+    </div>
+    <div class="proj-body">
+      <div class="proj-cat">Cloud</div>
+      <div class="proj-title">Déploiement VPS Linux</div>
+      <div class="proj-desc">Hébergement du portfolio sur VPS OVH : SSL Let's Encrypt, SSH et sauvegardes.</div>
+      <div class="proj-techs"><span class="tech-badge">OVH</span><span class="tech-badge">SSL</span><span class="tech-badge">SSH</span></div>
+    </div>
+  </div>
+
+</div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-eyebrow">Me contacter</div>
+        <h2 class="section-title">Contactez-moi</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-item">
+          <div class="contact-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="#93C5FD">
+              <path
+                d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z" />
+            </svg>
+          </div>
+          <div>
+            <div class="contact-label">Email</div>
+            <div class="contact-value">nicolasbelbeoch974@gmail.com</div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="#93C5FD">
+              <path
+                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.15 12 19.79 19.79 0 0 1 1.08 3.4 2 2 0 0 1 3.05 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.09 8.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 21 16z" />
+            </svg>
+          </div>
+          <div>
+            <div class="contact-label">Téléphone</div>
+            <div class="contact-value">06 68 88 38 54</div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="#93C5FD">
+              <path
+                d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" />
+            </svg>
+          </div>
+          <div>
+            <div class="contact-label">Localisation</div>
+            <div class="contact-value">Brest, 29800</div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="#93C5FD">
+              <path d="M12 16l-6-6h4V4h4v6h4zm-8 2h16v2H4z" />
+            </svg>
+          </div>
+          <div>
+            <div class="contact-label">CV disponible</div>
+            <div class="contact-value"><a href="https://portfolio-nicolas-belbeoch.netlify.app/CV_Nicolas_Belbeoch.pdf"
+                target="_blank" style="color:#93C5FD;">Télécharger mon CV →</a></div>
+          </div>
+        </div>
+      </div>
+      <div class="contact-links">
+        <a href="https://www.linkedin.com/in/nicolas-belbeoch-3893722bb/" target="_blank" class="contact-btn linkedin">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+            <path
+              d="M19 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2zM9 17H6.5v-7H9v7zM7.75 8.56a1.44 1.44 0 1 1 0-2.88 1.44 1.44 0 0 1 0 2.88zM18 17h-2.5v-3.5c0-.83-.67-1.5-1.5-1.5s-1.5.67-1.5 1.5V17H10v-7h2.5v1.12c.5-.75 1.38-1.12 2.25-1.12C16.55 10 18 11.45 18 13.5V17z" />
+          </svg>
+          LinkedIn
+        </a>
+        <a href="https://github.com/Nicolas815-wq" target="_blank" class="contact-btn github">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+            <path
+              d="M12 2C6.48 2 2 6.58 2 12.26c0 4.53 2.87 8.37 6.84 9.72.5.09.68-.22.68-.49v-1.7c-2.78.62-3.37-1.37-3.37-1.37-.45-1.17-1.1-1.48-1.1-1.48-.9-.63.07-.62.07-.62 1 .07 1.52 1.05 1.52 1.05.89 1.56 2.33 1.11 2.9.85.09-.66.35-1.11.63-1.37-2.22-.26-4.56-1.13-4.56-5.04 0-1.11.39-2.02 1.03-2.73-.1-.26-.45-1.29.1-2.69 0 0 .84-.27 2.75 1.05A9.4 9.4 0 0 1 12 7.83c.85 0 1.7.12 2.5.34 1.9-1.32 2.74-1.05 2.74-1.05.55 1.4.2 2.43.1 2.69.64.71 1.03 1.62 1.03 2.73 0 3.92-2.34 4.78-4.57 5.03.36.32.68.94.68 1.9v2.82c0 .27.18.59.69.49A10.27 10.27 0 0 0 22 12.26C22 6.58 17.52 2 12 2z" />
+          </svg>
+          GitHub
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2026 <strong style="color:#fff;">Nicolas Belbeoch</strong> | Étudiant BTS SIO – Option SISR &nbsp;·&nbsp;
+      <a href="#" onclick="openMentions()">Mentions Légales</a> &nbsp;·&nbsp;
+      <a href="https://portfolio-nicolas-belbeoch.netlify.app/CV_Nicolas_Belbeoch.pdf" target="_blank">CV Imprimable
+        (PDF)</a>
+    </p>
+  </footer>
+
+  <!-- MODAL MENTIONS LÉGALES -->
+  <div class="modal-overlay" id="mentionsModal" onclick="closeMentions(event)">
+    <div class="modal">
+      <button class="modal-close" onclick="document.getElementById('mentionsModal').classList.remove('open')">✕</button>
+      <h2>Mentions Légales</h2>
+
+      <h3>1. Identification du responsable</h3>
+      <p><strong>Nom :</strong> Nicolas Belbeoch<br>
+        <strong>Qualité :</strong> Étudiant en BTS SIO – Option SISR<br>
+        <strong>Adresse :</strong> Brest, 29800, France<br>
+        <strong>Email :</strong> nicolasbelbeoch974@gmail.com<br>
+        <strong>Téléphone :</strong> 06 68 88 38 54
+      </p>
+
+      <h3>2. Hébergement</h3>
+      <p>Ce site est hébergé par <strong>Netlify, Inc.</strong><br>
+        2325 3rd Street, Suite 296, San Francisco, California 94107, États-Unis.<br>
+        Site web : <a href="https://www.netlify.com" target="_blank" style="color:var(--blue);">www.netlify.com</a></p>
+
+      <h3>3. Propriété intellectuelle</h3>
+      <p>L'ensemble du contenu de ce site (textes, projets, structure) est la propriété exclusive de Nicolas Belbeoch,
+        sauf mention contraire. Toute reproduction, même partielle, est interdite sans accord préalable écrit.</p>
+
+      <h3>4. Données personnelles (RGPD)</h3>
+      <p>Ce site ne collecte aucune donnée personnelle via des formulaires ou des cookies de traçage. Les informations
+        de contact présentes sur ce site (email, téléphone) sont fournies volontairement par le responsable du site à
+        des fins professionnelles.</p>
+      <p>Conformément au Règlement Général sur la Protection des Données (RGPD – UE 2016/679) et à la loi Informatique
+        et Libertés du 6 janvier 1978, vous disposez d'un droit d'accès, de rectification et de suppression des données
+        vous concernant. Pour exercer ce droit, contactez : nicolasbelbeoch974@gmail.com.</p>
+
+      <h3>5. Responsabilité</h3>
+      <p>Nicolas Belbeoch ne saurait être tenu responsable des dommages directs ou indirects résultant de l'utilisation
+        de ce site ou d'informations qui y sont contenues. Les liens hypertextes présents sur ce site pointent vers des
+        sites extérieurs sur lesquels nous n'avons aucun contrôle.</p>
+
+      <h3>6. Loi applicable</h3>
+      <p>Les présentes mentions légales sont soumises au droit français. En cas de litige, les tribunaux français seront
+        seuls compétents.</p>
+
+      <h3>7. Crédits</h3>
+      <p>Portfolio conçu et développé par Nicolas Belbeoch. Polices utilisées : Sora & DM Sans (Google Fonts). Icônes :
+        SVG personnalisés.</p>
+
+      <p style="margin-top:1.5rem;font-size:12px;color:#94A3B8;">Dernière mise à jour : avril 2026</p>
+    </div>
+  </div>
+
+  <script>
+    function toggleMenu() { document.getElementById('navLinks').classList.toggle('open'); }
+    function closeMenu() { document.getElementById('navLinks').classList.remove('open'); }
+    function openMentions() { document.getElementById('mentionsModal').classList.add('open'); return false; }
+    function closeMentions(e) { if (e.target === document.getElementById('mentionsModal')) document.getElementById('mentionsModal').classList.remove('open'); }
+    // Active nav highlight
+    window.addEventListener('scroll', function () {
+      var sections = ['home', 'about', 'skills', 'projets', 'contact'];
+      var links = document.querySelectorAll('.nav-links a');
+      var pos = window.scrollY + 100;
+      sections.forEach(function (id, i) {
+        var el = document.getElementById(id);
+        if (el && pos >= el.offsetTop && pos < el.offsetTop + el.offsetHeight) {
+          links.forEach(function (l) { l.style.color = ''; });
+          if (links[i]) links[i].style.color = '#2563EB';
+        }
+      });
+    });
+  </script>
+</body>
+
+</html>
